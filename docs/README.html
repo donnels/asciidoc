@@ -523,7 +523,7 @@ pre.rouge .s, pre.rouge .sa, pre.rouge .sc, pre.rouge .dl, pre.rouge .sd, pre.ro
 pre.rouge .nd {
   color: #8250df;
 }
-pre.rouge .nf, pre.rouge .fm {
+pre.rouge .nf, pre.rouge .fm, pre.rouge .scad-call-local, pre.rouge .scad-call-other {
   color: #8250df;
 }
 pre.rouge .err {
@@ -648,13 +648,13 @@ missing-definition check: includes, scope, and earlier notebook cells are not re
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="rouge highlight"><code data-lang="openscad">module ring(radius, height) {
-    difference() {
-        cylinder(r=radius, h=height, $fn=64);
-        cylinder(r=radius-2, h=height+1, $fn=64);
-    }
-}
-ring(10, 5);</code></pre>
+<pre class="rouge highlight"><code data-lang="openscad"><span class="k">module</span><span class="w"> </span><span class="nf">ring</span><span class="p">(</span><span class="n">radius</span><span class="p">,</span><span class="w"> </span><span class="n">height</span><span class="p">)</span><span class="w"> </span><span class="scad-depth-0">{</span><span class="w">
+    </span><span class="nb">difference</span><span class="p">()</span><span class="w"> </span><span class="scad-depth-1">{</span><span class="w">
+        </span><span class="nb">cylinder</span><span class="p">(</span><span class="n">r</span><span class="o">=</span><span class="n">radius</span><span class="p">,</span><span class="w"> </span><span class="n">h</span><span class="o">=</span><span class="n">height</span><span class="p">,</span><span class="w"> </span><span class="vg">$fn</span><span class="o">=</span><span class="m">64</span><span class="p">);</span><span class="w">
+        </span><span class="nb">cylinder</span><span class="p">(</span><span class="n">r</span><span class="o">=</span><span class="n">radius</span><span class="o">-</span><span class="m">2</span><span class="p">,</span><span class="w"> </span><span class="n">h</span><span class="o">=</span><span class="n">height</span><span class="o">+</span><span class="m">1</span><span class="p">,</span><span class="w"> </span><span class="vg">$fn</span><span class="o">=</span><span class="m">64</span><span class="p">);</span><span class="w">
+    </span><span class="scad-depth-1">}</span><span class="w">
+</span><span class="scad-depth-0">}</span><span class="w">
+</span><span class="scad-call-local">ring</span><span class="p">(</span><span class="m">10</span><span class="p">,</span><span class="w"> </span><span class="m">5</span><span class="p">);</span></code></pre>
 </div>
 </div>
 </div>
@@ -844,7 +844,7 @@ ring(10, 5);</code></pre>
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-12-01 15:17:57 UTC
+Last updated 2026-12-01 15:24:12 UTC
 </div>
 </div>
 </body>
