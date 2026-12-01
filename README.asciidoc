@@ -65,6 +65,28 @@ This document is to test the output and as an example.
 
 == Github Actions
 
+== OpenSCAD syntax highlighting
+
+The container automatically loads its OpenSCAD lexer for Rouge.
+Use `:source-highlighter: rouge` and `[source,openscad]` blocks in documents
+rendered with `asciidoctor` or `asciidoctor-pdf`. The `scad` alias is also supported.
+Set `:rouge-style: openscad` for depth-colored matching braces and square brackets.
+The six-color palette repeats for deeper nesting; strings and comments are ignored.
+Calls to names defined in the same code block are bold purple; other calls are
+italic brown, and built-ins are blue. This is a lexical distinction, not a
+missing-definition check: includes, scope, and earlier notebook cells are not resolved.
+
+[source,openscad]
+----
+module ring(radius, height) {
+    difference() {
+        cylinder(r=radius, h=height, $fn=64);
+        cylinder(r=radius-2, h=height+1, $fn=64);
+    }
+}
+ring(10, 5);
+----
+
 == Example asciidoc
 This section containe some example asciidoc material.
 
